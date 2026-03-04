@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="profile.css">
+    <title>Inscription</title>
+</head>
+<body>
+    <div class="main">
+    <div class="container">
+        <form method="POST">
+            <div style="margin-bottom: 2rem">
+                <h2 class="title">Inscription</h2>
+            </div>
+
+            <label for="nom" class="label">Nom*</label>
+            <input
+                type="text"
+                id="nom"
+                class="input"
+                placeholder="Entrer votre nom"
+                required
+            /> 
+            <label for="prenom" class="label">prenom*</label>
+            <input
+                type="text"
+                id="prenom"
+                class="input"
+                placeholder="Entrer votre prenom"
+                required
+            />
+            <label  class="label">Sexe*</label>
+            <input style="margin-bottom: 2rem;" type="radio">Homme</input>
+            <input style="margin-bottom: 2rem;"  type ="radio">Femme</input>
+
+            <label for="email" class="label">Email*</label>
+            <input
+                type="email"
+                name="email"
+                id="email"
+                class="input"
+                placeholder="Entrer votre email"
+                required
+            />
+
+            <label for="phone" class="label"
+                >Tel (Optionel)</label
+            >
+            <input
+                type="tel"
+                name="phone"
+                id="phone"
+                class="input"
+                placeholder="Entrer votre numero de telephone"
+            />
+
+            <label for="country" class="label">Lieu de naissance*</label>
+            <select name="country" id="country" class="select" required>
+                <option value="Tunisie">Tunisie</option>
+                <option value="USA">United States</option>
+                <option value="UK">United Kingdom</option>
+                <option value="Canada">Canada</option>
+                <option value="France">France</option>
+            </select>
+
+           <label for="date" class="label">Date de naissance*</label><br/>
+            <input id="date" type="date"  class="input" required></input>
+
+            <label for="profile-image" class="label"
+                >Photo de profile (Optionel)</label
+            >
+            <input
+                type="file"
+                name="profile-image"
+                id="profile-image"
+                accept=".jpg,.jpeg,.png"
+                class="file"
+            />
+
+            <div class="checkbox-row">
+                <input
+                    type="checkbox"
+                    id="confirmation"
+                    class="checkbox"
+                    required
+                />
+
+                <label
+                    for="confirmation"
+                    style="margin: 0; font-weight: 500"
+                    class="label"
+                >
+                    Je confirme que les informations sont exactes
+                </label>
+            </div>
+
+            <button class="btn">Submit</button>
+            <input class="btn-reset" type="reset">
+        </form>
+    </div>
+</div>
+</body>
+</html>
